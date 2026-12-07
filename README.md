@@ -2,7 +2,7 @@
 
 C#-app (.NET MAUI) waarmee klanten van een energieleverancier hun gas-, stroom- en kostenverbruik per jaar, maand en dag kunnen zien. Schoolproject (MBO Software Development, 2 weken).
 
-![Screenshot](docs/screenshot.png)
+![Screenshot](docs/energy.png)
 
 ## Functies
 - Overzicht van stroom, gas en kosten in euro
