@@ -1,0 +1,11 @@
+<Shell
+    x:Class="EnergyReport.App.AppShell"
+    xmlns:local="clr-namespace:EnergyReport.App"
+    Title="EnergyReport.App">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>

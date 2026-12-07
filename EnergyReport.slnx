@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EnergyReport.App/EnergyReport.App.csproj" />
+  <Project Path="EnergyReport.Library/EnergyReport.Library.csproj" />
+</Solution>

@@ -1,0 +1,80 @@
+<ContentPage
+    BackgroundColor="#F4F6FA"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="EnergyReport.App.MainPage">
+<ScrollView>
+    <VerticalStackLayout Spacing="25">
+
+        <!-- kop met importknop -->
+        <Grid BackgroundColor="#1B2A49" Padding="30,25">
+            <VerticalStackLayout Spacing="4" HorizontalOptions="Start">
+                <Label Text="Energy Report" FontSize="36" FontAttributes="Bold" TextColor="White" />
+                <Label Text="jou persoonlike energy report" FontSize="18" TextColor="#A9B7D6" />
+            </VerticalStackLayout>
+            <Button Text="Importeer CSV" Clicked="OnImportClicked"
+                    HorizontalOptions="End" VerticalOptions="Center"
+                    BackgroundColor="#2E9E5B" TextColor="White"
+                    FontSize="18" HeightRequest="50" Padding="25,0" CornerRadius="12" />
+        </Grid>
+
+        <VerticalStackLayout Padding="30,0,30,30" Spacing="20">
+
+            <!-- wat wil je zien -->
+            <HorizontalStackLayout Spacing="12">
+                <Button x:Name="StroomKnop" Text="Stroom" Clicked="OnSoortClicked"
+                        FontSize="18" HeightRequest="50" WidthRequest="120" CornerRadius="12" />
+                <Button x:Name="GasKnop" Text="Gas" Clicked="OnSoortClicked"
+                        FontSize="18" HeightRequest="50" WidthRequest="120" CornerRadius="12" />
+                <Button x:Name="EuroKnop" Text="Euro" Clicked="OnSoortClicked"
+                        FontSize="18" HeightRequest="50" WidthRequest="120" CornerRadius="12" />
+            </HorizontalStackLayout>
+
+            <!-- Welke periode -->
+            <HorizontalStackLayout Spacing="12">
+                <Button x:Name="JaarKnop" Text="Jaar" Clicked="OnNiveauClicked"
+                        FontSize="18" HeightRequest="50" WidthRequest="120" CornerRadius="12" />
+                <Button x:Name="MaandKnop" Text="Maand" Clicked="OnNiveauClicked"
+                        FontSize="18" HeightRequest="50" WidthRequest="120" CornerRadius="12" />
+                <Button x:Name="DagKnop" Text="Dag" Clicked="OnNiveauClicked"
+                        FontSize="18" HeightRequest="50" WidthRequest="120" CornerRadius="12" />
+            </HorizontalStackLayout>
+
+            <!-- witte kaart met  grafiek -->
+            <Border BackgroundColor="White" Stroke="#E2E6EF" Padding="25"
+                    StrokeShape="RoundRectangle 20">
+                <VerticalStackLayout Spacing="15">
+                    <Label x:Name="TitelLabel" FontSize="26" FontAttributes="Bold" TextColor="#1B2A49" />
+
+                    <Grid ColumnDefinitions="Auto,*,Auto">
+                        <Button x:Name="VorigeKnop" Text="◀" Clicked="OnVorigeClicked"
+                                BackgroundColor="#1B2A49" TextColor="White"
+                                FontSize="20" WidthRequest="60" HeightRequest="50" CornerRadius="12" />
+                        <Label x:Name="PeriodeLabel" Grid.Column="1" FontSize="24"
+                               TextColor="#1B2A49" HorizontalTextAlignment="Center" VerticalOptions="Center" />
+                        <Button x:Name="VolgendeKnop" Grid.Column="2" Text="▶" Clicked="OnVolgendeClicked"
+                                BackgroundColor="#1B2A49" TextColor="White"
+                                FontSize="20" WidthRequest="60" HeightRequest="50" CornerRadius="12" />
+                    </Grid>
+
+                    <ScrollView Orientation="Horizontal" HeightRequest="360">
+                        <HorizontalStackLayout x:Name="GrafiekLayout" Spacing="10" HeightRequest="340" />
+                    </ScrollView>
+
+                    <Label x:Name="TotaalLabel" FontSize="22" FontAttributes="Bold" TextColor="#1B2A49" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- witte kaart met duurste dagen -->
+            <Border BackgroundColor="White" Stroke="#E2E6EF" Padding="25"
+                    StrokeShape="RoundRectangle 20">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Top 5 duurste dagen" FontSize="24" FontAttributes="Bold" TextColor="#1B2A49" />
+                    <VerticalStackLayout x:Name="DuursteDagenLayout" Spacing="6" />
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </VerticalStackLayout>
+</ScrollView>
+</ContentPage>

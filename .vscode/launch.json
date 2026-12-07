@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "EnergyReport.App (Mac Catalyst)",
+      "type": "dotnet",
+      "request": "launch",
+      "projectPath": "${workspaceFolder}/EnergyReport.App/EnergyReport.App.csproj",
+      "launchSettingsProfile": ""
+    }
+  ]
+}
